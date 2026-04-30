@@ -1,6 +1,14 @@
 const express = require("express");
-const sql = require("mysql2/promise");
-
 const app = express();
 
+app.get("/", (req,res)=>{
+    res.send("<h1>testing</h1>");
+})
+
 app.listen(4000, ()=>console.log("connected on port 4000"));
+
+module.exports = app;
+
+
+
+
