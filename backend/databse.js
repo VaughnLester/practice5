@@ -1,4 +1,4 @@
-const sql = require("mysql2/promise");
+import sql from "mysql2/promise";
 
 //db
 const db = sql.createPool({
@@ -12,4 +12,4 @@ const db = sql.createPool({
     queueLimit: 0
 })
 
-module.exports = db;
+export  {db};
